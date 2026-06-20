@@ -1,0 +1,8 @@
+# 3.2.14 LAB - Essentials of the while loop - Pyramid Builder
+# Calculates pyramid height based on number of blocks
+
+blocks = int(input("Enter the number of blocks: ")) 
+
+height = int(((2*blocks)+1/4)**(1/2)-(1/2)) 
+
+print("The height of the pyramid: ", height) 
